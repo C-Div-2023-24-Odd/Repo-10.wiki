@@ -1,4 +1,4 @@
-### ****1.1 Question and Answers:****
+### ****2.1 Establishing Functions:****
 
 ***
 
@@ -6,7 +6,7 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-  | functions
+ Sl no | functions
 
 #  Function tree:
  
