@@ -11,8 +11,14 @@
 1 | It must sprinkle color properly
 2 | Accept choice from user
 3 | It should the store
-3 | It has to follow the instruction given by user
-4 | It should store the sparkle
+4 | It has to follow the instruction given by user
+5 | It should store the sparkle
+6 | store the stencils
+7 | sensing the obstacles
+8 | selecting the stencil
+9 | selecting the rangoli color
+10 | filling the color
+
 
 #  Function tree:
  
