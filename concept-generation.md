@@ -21,8 +21,7 @@
 
 
 #2.2 Function tree:
- 
-![image](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145913371/8fb82d7e-b853-4906-bcd8-e5ab16d1660f)
+ ![image](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145913371/8fb82d7e-b853-4906-bcd8-e5ab16d1660f)
 
 
 ### ****2.3 Functional clustering :****
