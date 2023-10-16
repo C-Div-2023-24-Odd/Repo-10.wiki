@@ -25,7 +25,7 @@
 ![WhatsApp Image 2023-10-12 at 12 51 31](https://github.com/PrashantHegde24122005/wiki/assets/145666984/49daa99e-ee25-4e06-a061-7cb2c8fc1ddc)
 
 ### ****2.3 Functional clustering :****
-![image](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145913371/35f30b14-4d81-44df-81aa-ff76eeefc222)
+![image](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145913371/1e7f5b63-7c9b-4c3d-9002-9f787f379888)
 
 
 
