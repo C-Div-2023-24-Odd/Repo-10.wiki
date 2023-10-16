@@ -7,6 +7,12 @@
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
  Sl no | functions
+-- | --
+1 | It must sprinkle color properly
+2 | Accept choice from user
+3 | It should the store
+3 | It has to follow the instruction given by user
+4 | It should store the sparkle
 
 #  Function tree:
  
