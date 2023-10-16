@@ -22,7 +22,6 @@
 
 #2.2 Function tree:
  
-![WhatsApp Image 2023-10-12 at 12 51 31](https://github.com/PrashantHegde24122005/wiki/assets/145666984/49daa99e-ee25-4e06-a061-7cb2c8fc1ddc)
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145913371/8fb82d7e-b853-4906-bcd8-e5ab16d1660f)
 
 
