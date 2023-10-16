@@ -1,3 +1,13 @@
+### ****1.1 Question and Answers:****
+
+***
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+  | functions
+
 #  Function tree:
  
 ![WhatsApp Image 2023-10-12 at 12 51 31](https://github.com/PrashantHegde24122005/wiki/assets/145666984/49daa99e-ee25-4e06-a061-7cb2c8fc1ddc)
