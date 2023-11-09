@@ -1,3 +1,4 @@
-# Function Tree
+  
+![Screenshot (61)](https://github.com/C-Div-2023-24-Odd/Repo-10/assets/145666984/06b1b23e-2766-4433-8c0f-8219334bba83)
 
-![Screenshot (40)](https://github.com/PrashantHegde24122005/wiki/assets/145666984/d2462f2a-c9df-44dc-8015-5170caae3e91)
+
